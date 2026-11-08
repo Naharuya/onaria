@@ -1,0 +1,62 @@
+{
+  "blog_url": "https://blog.naver.com/onaria_ai",
+  "status": "prepared_not_applied_security_verification_pending",
+  "direction": "ONARIA 현재 웹 브랜드와 통일",
+  "palette": {
+    "navy": "#111C2E",
+    "ivory": "#FAF8F3",
+    "text": "#1C2B3B",
+    "cream": "#F5ECD9"
+  },
+  "header": {
+    "text": "ONARIA",
+    "korean": "오나리아",
+    "headline": "모든 마음에는 저마다의 길이 있습니다.",
+    "subtitle": "EVERY HEART HAS ITS OWN WAY",
+    "target_width": 966,
+    "height": 320,
+    "asset_status": "기존 녹색 시안 제외, 공식 심볼 원본 재사용 필요",
+    "emblem_source": "https://onaria.ai.kr/assets/onaria-emblem.svg"
+  },
+  "layout": {
+    "desktop": "상단 타이틀 + 바로 아래 주제 메뉴 + 넓은 본문 + 간결한 프로필/카테고리 사이드바",
+    "mobile": "별도 모바일 홈 확인 후 지원되는 항목만 적용",
+    "menus": [
+      "ONARIA 시작하기",
+      "기도와 묵상",
+      "말씀과 일상",
+      "마음 기록과 작은 실천",
+      "ONARIA 소식·사용 안내"
+    ]
+  },
+  "benchmarks": [
+    {
+      "url": "https://www.glorify.global/app/the-app",
+      "observed": "크림색 배경, 큰 세리프 제목, 여백, 명확한 소개와 행동 버튼",
+      "adaptation": "여백과 타이포그래피만 참고, 문구와 이미지는 ONARIA 고유 제작"
+    },
+    {
+      "url": "https://abide.com/",
+      "observed": "묵상과 수면 등 목적별 콘텐츠 안내",
+      "adaptation": "ONARIA에서는 기도·말씀·마음 기록 주제로 정리"
+    }
+  ],
+  "naver_title_guide": "https://help.naver.com/service/5593/contents/15274?lang=ko&osType=PC",
+  "implementation_notes": [
+    "기존 스킨 저장 후 수정",
+    "타이틀 이미지 966px, 50~600px, 20MB 미만",
+    "이미지 업로드 후 기본 제목 중복 노출 확인",
+    "실제 카테고리 링크만 사용",
+    "모바일 화면 검증",
+    "전체 화면 시안과 실제 적용 결과를 구분"
+  ],
+  "applied_changes": [],
+  "brand_source": "https://onaria.ai.kr/",
+  "font": "system-ui 기반 고딕, 블로그에서는 제공 폰트 중 유사 고딕 사용",
+  "verification": {
+    "homepage": "현재 UI와 계산된 색상 확인",
+    "webapp": "동일 심볼 및 슬로건 확인",
+    "native_apps": "Android/iOS 실기기 최신 화면 미확인",
+    "naver": "보안 확인으로 미적용"
+  }
+}

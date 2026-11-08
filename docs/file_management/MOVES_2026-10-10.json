@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "time": "2026-10-10T23:12:49.066016+09:00",
+  "moves": [
+    {
+      "original": "/Users/ari/ARI/projects/onaria/docs/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "current": "/Users/ari/ARI/projects/onaria/docs/business/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "compatibility_link": "/Users/ari/ARI/projects/onaria/docs/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "sha256": {
+        "ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx": "565ae2d8a9256b74fad179298832ee8d27193abfc6a6d703b67e8841fc6e2ee5"
+      },
+      "verification": "PASS"
+    },
+    {
+      "original": "/Users/Shared/ONARIA/marketing_auto_v5/naver_blog_setup",
+      "current": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup",
+      "compatibility_link": "/Users/Shared/ONARIA/marketing_auto_v5/naver_blog_setup",
+      "sha256": {
+        "naver_home_design.json": "239a715d0db7a7ec4f55cef5d67dda202f3900f2e496528dd2caf96897d9f140",
+        "ONARIA_블로그_첫소개글.txt": "6d462cd7e56c2eb9e050508c4994bf84710a8bded9a901b51c2dd5e1ce89d9de",
+        "onariabanner.png": "4e6fcaad73c083e97eb394e8200cc5ffafee4d2ccc42e9cfbff11cf4f5b375be",
+        "onaria-emblem.svg.png": "d1e3d3d2763d303cd9d8cfb4a621e0500b0c77dd9832ebdbc79eae7a19b1154a",
+        "naver_editorial.json": "0a05f133e1aca6b182161151b09963df20d9f076f04dfa4b6a3ec30450429f35",
+        "onariaprofile.png": "86d2659c6ca11a0a80eb3ed435e81333d8d1e6555becca628fe5f66baeda99fe"
+      },
+      "verification": "PASS"
+    }
+  ],
+  "downloads": "BLOCKED: macOS Operation not permitted",
+  "generated_output": "kept at automation path; indexed only"
+}

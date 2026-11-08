@@ -1,0 +1,1297 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-10-10T23:32:50.891171+09:00",
+  "states": [
+    "다운로드 폴더: macOS 접근 차단(Operation not permitted); 조회·이동 미완료"
+  ],
+  "files": [
+    {
+      "category": "개발 문서",
+      "name": "AI_COST_ROUTER_V1_REAL_2026-09-12.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/AI_COST_ROUTER_V1_REAL_2026-09-12.md",
+      "bytes": 14556,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "AI_COST_ROUTER_V1_REAL_FIXES_2026-09-12.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/AI_COST_ROUTER_V1_REAL_FIXES_2026-09-12.md",
+      "bytes": 9686,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "AI_COST_ROUTER_V1_STABILIZATION_2.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/AI_COST_ROUTER_V1_STABILIZATION_2.md",
+      "bytes": 7954,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ANDROID_RELEASE_UPDATE.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ANDROID_RELEASE_UPDATE.md",
+      "bytes": 5338,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APPLE_ACCOUNT_DELETION.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/APPLE_ACCOUNT_DELETION.md",
+      "bytes": 2690,
+      "modified": "2026-10-07T13:35:50+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APPLE_ANDROID_SETUP_20261006.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/APPLE_ANDROID_SETUP_20261006.md",
+      "bytes": 4764,
+      "modified": "2026-10-06T18:34:00+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APP_INVITATION_LINKS.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/APP_INVITATION_LINKS.md",
+      "bytes": 3542,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APP_PRODUCTION_API.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/APP_PRODUCTION_API.md",
+      "bytes": 2617,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APP_STORE_CONTENT_RELEASE_GATE.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/APP_STORE_CONTENT_RELEASE_GATE.md",
+      "bytes": 5103,
+      "modified": "2026-10-07T13:41:40+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ARI_COMPLIANCE_STANDARD.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ARI_COMPLIANCE_STANDARD.md",
+      "bytes": 5559,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "CAFE24_ZIP_DEPLOYMENT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/CAFE24_ZIP_DEPLOYMENT.md",
+      "bytes": 7441,
+      "modified": "2026-10-07T11:53:55+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "CROSS_LIGHT_FLOW_REVIEW.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/CROSS_LIGHT_FLOW_REVIEW.md",
+      "bytes": 5979,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "FLOW_CHANGE_MINDCARD_GAME_GROWTH.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/FLOW_CHANGE_MINDCARD_GAME_GROWTH.md",
+      "bytes": 2325,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "IOS_DEPENDENCY_LOCKS.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/IOS_DEPENDENCY_LOCKS.md",
+      "bytes": 1342,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "LOGIN_UX_UPDATE_20261006.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/LOGIN_UX_UPDATE_20261006.md",
+      "bytes": 4066,
+      "modified": "2026-10-06T18:15:38+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_AGENT_TEAM.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_AGENT_TEAM.md",
+      "bytes": 2280,
+      "modified": "2026-10-07T13:23:14+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_FILES.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_FILES.md",
+      "bytes": 944,
+      "modified": "2026-10-10T23:13:47+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_MASTER_LOG.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_MASTER_LOG.md",
+      "bytes": 9411,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_MASTER_PRODUCT_PLAN.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_MASTER_PRODUCT_PLAN.md",
+      "bytes": 6236,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_NAMING_MIGRATION.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_NAMING_MIGRATION.md",
+      "bytes": 4582,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "기존 경로 연결",
+      "name": "ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "bytes": 7065,
+      "modified": "2026-10-10T22:51:35+09:00",
+      "status": "연결 → /Users/ari/ARI/projects/onaria/docs/business/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_WEBSITE_V2.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_WEBSITE_V2.md",
+      "bytes": 6221,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ONARIA_WEB_DEPLOYMENT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ONARIA_WEB_DEPLOYMENT.md",
+      "bytes": 22883,
+      "modified": "2026-09-19T18:09:57+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "README.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/README.md",
+      "bytes": 3642,
+      "modified": "2026-09-19T18:09:57+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "SOCIAL_LOGIN_RECOVERY_20261006.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/SOCIAL_LOGIN_RECOVERY_20261006.md",
+      "bytes": 3243,
+      "modified": "2026-10-06T19:22:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "STORE_LISTING_COPY_KO.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/STORE_LISTING_COPY_KO.md",
+      "bytes": 3725,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "STORE_SUBMISSION_CHECKLIST.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/STORE_SUBMISSION_CHECKLIST.md",
+      "bytes": 10031,
+      "modified": "2026-10-10T16:30:57+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "UI_UX_FINAL_REVIEW.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/UI_UX_FINAL_REVIEW.md",
+      "bytes": 5001,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ai-cost-router-v1.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/ai-cost-router-v1.md",
+      "bytes": 9561,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "AI_COST_GATE_PERSISTENCE_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/AI_COST_GATE_PERSISTENCE_REPORT.md",
+      "bytes": 9142,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "AI_COST_GATE_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/AI_COST_GATE_REPORT.md",
+      "bytes": 10882,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "APP_RUNTIME_REPAIR_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/APP_RUNTIME_REPAIR_REPORT.md",
+      "bytes": 4679,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "BUILD_REPAIR_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/BUILD_REPAIR_REPORT.md",
+      "bytes": 19469,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "CROSS_GAME_BETA_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/CROSS_GAME_BETA_REPORT.md",
+      "bytes": 5154,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "CROSS_LIGHT_GAME_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/CROSS_LIGHT_GAME_REPORT.md",
+      "bytes": 10629,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ENGAGEMENT_INTEGRATION_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/ENGAGEMENT_INTEGRATION_REPORT.md",
+      "bytes": 3831,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "GROWTH_FLOW_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/GROWTH_FLOW_REPORT.md",
+      "bytes": 2316,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "IDENTITY_INTEGRATION_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/IDENTITY_INTEGRATION_REPORT.md",
+      "bytes": 2931,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "NON_AI_DEVELOPMENT_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/NON_AI_DEVELOPMENT_REPORT.md",
+      "bytes": 7502,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "SAFETY_VERIFICATION_REPORT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/SAFETY_VERIFICATION_REPORT.md",
+      "bytes": 7250,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "SECURITY_PRIVACY_REVIEW.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/archive/SECURITY_PRIVACY_REVIEW.md",
+      "bytes": 27970,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "사업·공모전",
+      "name": "ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "path": "/Users/ari/ARI/projects/onaria/docs/business/ONARIA_SDGs_예비창업가_사업계획서_쉬운초안.docx",
+      "bytes": 7065,
+      "modified": "2026-10-10T22:51:35+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "cross_game_beta_feedback.csv",
+      "path": "/Users/ari/ARI/projects/onaria/docs/cross_game_beta_feedback.csv",
+      "bytes": 180,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "ACCOUNT_DELETION.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/feature-architecture/ACCOUNT_DELETION.md",
+      "bytes": 5689,
+      "modified": "2026-10-02T16:58:55+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "CONVERSATION_TO_GROWTH_FLOW.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/feature-architecture/CONVERSATION_TO_GROWTH_FLOW.md",
+      "bytes": 3057,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "FEATURE_TEMPLATE.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/feature-architecture/FEATURE_TEMPLATE.md",
+      "bytes": 391,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "README.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/feature-architecture/README.md",
+      "bytes": 1059,
+      "modified": "2026-10-01T17:11:37+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "파일 관리",
+      "name": "MOVES_2026-10-10.json",
+      "path": "/Users/ari/ARI/projects/onaria/docs/file_management/MOVES_2026-10-10.json",
+      "bytes": 1721,
+      "modified": "2026-10-10T23:12:49+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "파일 관리",
+      "name": "ONARIA_FILE_INDEX.csv",
+      "path": "/Users/ari/ARI/projects/onaria/docs/file_management/ONARIA_FILE_INDEX.csv",
+      "bytes": 19837,
+      "modified": "2026-10-10T23:13:47+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "파일 관리",
+      "name": "ONARIA_FILE_INDEX.json",
+      "path": "/Users/ari/ARI/projects/onaria/docs/file_management/ONARIA_FILE_INDEX.json",
+      "bytes": 34762,
+      "modified": "2026-10-10T23:13:47+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "파일 관리",
+      "name": "ONARIA_FILE_INDEX.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/file_management/ONARIA_FILE_INDEX.md",
+      "bytes": 18147,
+      "modified": "2026-10-10T23:13:47+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "파일 관리",
+      "name": "update_file_index.py",
+      "path": "/Users/ari/ARI/projects/onaria/docs/file_management/update_file_index.py",
+      "bytes": 3804,
+      "modified": "2026-10-10T23:13:23+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "PROCESS_CODE_MAP.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/guides/PROCESS_CODE_MAP.md",
+      "bytes": 17479,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "PROJECT_STRUCTURE.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/guides/PROJECT_STRUCTURE.md",
+      "bytes": 2855,
+      "modified": "2026-09-19T18:09:57+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "SAFETY_CATEGORIES.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/guides/SAFETY_CATEGORIES.md",
+      "bytes": 3741,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "TECH_STACK_AND_DEPLOYMENT.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/guides/TECH_STACK_AND_DEPLOYMENT.md",
+      "bytes": 6713,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발 문서",
+      "name": "TESTING_GUIDE.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/guides/TESTING_GUIDE.md",
+      "bytes": 3369,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "AUTOMATION_CHECK_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/AUTOMATION_CHECK_2026-10-10.md",
+      "bytes": 1669,
+      "modified": "2026-10-10T23:32:50+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "ONARIA_블로그_첫소개글.txt",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/ONARIA_블로그_첫소개글.txt",
+      "bytes": 2055,
+      "modified": "2026-10-07T00:48:32+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "naver_editorial.json",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/naver_editorial.json",
+      "bytes": 3336,
+      "modified": "2026-10-07T00:48:32+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "naver_home_design.json",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/naver_home_design.json",
+      "bytes": 2423,
+      "modified": "2026-10-07T01:01:19+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "onaria-emblem.svg.png",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/onaria-emblem.svg.png",
+      "bytes": 188220,
+      "modified": "2026-10-07T01:23:02+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "onariabanner.png",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/onariabanner.png",
+      "bytes": 41670,
+      "modified": "2026-10-07T01:24:38+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "블로그·홍보",
+      "name": "onariaprofile.png",
+      "path": "/Users/ari/ARI/projects/onaria/docs/marketing/blog/naver_blog_setup/onariaprofile.png",
+      "bytes": 25236,
+      "modified": "2026-10-07T01:24:38+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "APP_REVIEW_2026-09-11.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/APP_REVIEW_2026-09-11.md",
+      "bytes": 4503,
+      "modified": "2026-09-19T15:37:29+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "APP_STORE_BUILD_2026-10-07.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/APP_STORE_BUILD_2026-10-07.md",
+      "bytes": 6605,
+      "modified": "2026-10-07T19:33:27+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "APP_STORE_READINESS_2026-10-07.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/APP_STORE_READINESS_2026-10-07.md",
+      "bytes": 5987,
+      "modified": "2026-10-07T15:08:16+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "APP_STORE_SUBMISSION_PACKAGE_2026-10-07.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/APP_STORE_SUBMISSION_PACKAGE_2026-10-07.md",
+      "bytes": 14290,
+      "modified": "2026-10-10T12:00:36+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "GABIA_APPLE_DEPLOYMENT_2026-10-07.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/GABIA_APPLE_DEPLOYMENT_2026-10-07.md",
+      "bytes": 4983,
+      "modified": "2026-10-07T14:50:05+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_APPLE_ISOLATION_RUNBOOK_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_APPLE_ISOLATION_RUNBOOK_2026-10-10.md",
+      "bytes": 2319,
+      "modified": "2026-10-10T14:01:09+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_BACKUP_RUNBOOK_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_BACKUP_RUNBOOK_2026-10-10.md",
+      "bytes": 2678,
+      "modified": "2026-10-10T16:30:43+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_BUILD20_ARTIFACT_MANIFEST_2026-10-10.json",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_BUILD20_ARTIFACT_MANIFEST_2026-10-10.json",
+      "bytes": 2459,
+      "modified": "2026-10-10T21:57:58+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_LOCAL_REVIEW_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_LOCAL_REVIEW_2026-10-10.md",
+      "bytes": 212987,
+      "modified": "2026-10-10T22:06:50+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_SOCIAL_IDENTITY_BUILD20_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_SOCIAL_IDENTITY_BUILD20_2026-10-10.md",
+      "bytes": 13425,
+      "modified": "2026-10-10T22:06:50+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_WEB_APP_PARITY_2026-10-10.md",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/ONARIA_WEB_APP_PARITY_2026-10-10.md",
+      "bytes": 7233,
+      "modified": "2026-10-10T17:05:30+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_AUTH_INTEGRATION_CANDIDATE_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_AUTH_INTEGRATION_CANDIDATE_2026-10-10.patch",
+      "bytes": 91869,
+      "modified": "2026-10-10T12:24:21+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_BUILD20_LOCAL_STARTUP_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_BUILD20_LOCAL_STARTUP_2026-10-10.patch",
+      "bytes": 2309,
+      "modified": "2026-10-10T21:36:36+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_BUILD20_NAVER_SAFE_DIAGNOSTICS_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_BUILD20_NAVER_SAFE_DIAGNOSTICS_2026-10-10.patch",
+      "bytes": 4794,
+      "modified": "2026-10-10T21:56:48+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_ORIGIN_MAIN_AUTH_CANDIDATE_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_ORIGIN_MAIN_AUTH_CANDIDATE_2026-10-10.patch",
+      "bytes": 100273,
+      "modified": "2026-10-10T14:05:57+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_ORIGIN_MAIN_RELEASE_CANDIDATE_1.0.0_19_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_ORIGIN_MAIN_RELEASE_CANDIDATE_1.0.0_19_2026-10-10.patch",
+      "bytes": 137810,
+      "modified": "2026-10-10T16:31:05+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_SOCIAL_IDENTITY_BUILD20_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_SOCIAL_IDENTITY_BUILD20_2026-10-10.patch",
+      "bytes": 21345,
+      "modified": "2026-10-10T21:24:58+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "개발·출시",
+      "name": "ONARIA_SOCIAL_IDENTITY_BUILD20_EXPLICIT_CHOICE_2026-10-10.patch",
+      "path": "/Users/ari/ARI/projects/onaria/docs/releases/patches/ONARIA_SOCIAL_IDENTITY_BUILD20_EXPLICIT_CHOICE_2026-10-10.patch",
+      "bytes": 4299,
+      "modified": "2026-10-10T21:33:02+09:00",
+      "status": "확인"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "captions.srt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/captions.srt",
+      "bytes": 735,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/card_1.png",
+      "bytes": 43420,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/card_2.png",
+      "bytes": 39713,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/card_3.png",
+      "bytes": 45251,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_4.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/card_4.png",
+      "bytes": 44492,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_5.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/card_5.png",
+      "bytes": 43223,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_01.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_01.mp4",
+      "bytes": 117379,
+      "modified": "2026-10-07T00:28:55+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_02.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_02.mp4",
+      "bytes": 117293,
+      "modified": "2026-10-07T00:28:59+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_03.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_03.mp4",
+      "bytes": 116666,
+      "modified": "2026-10-07T00:29:02+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_04.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_04.mp4",
+      "bytes": 117495,
+      "modified": "2026-10-07T00:29:05+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_05.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_05.mp4",
+      "bytes": 118251,
+      "modified": "2026-10-07T00:29:09+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_06.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/clip_06.mp4",
+      "bytes": 118501,
+      "modified": "2026-10-07T00:29:12+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "concat.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/concat.txt",
+      "bytes": 114,
+      "modified": "2026-10-07T00:29:12+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "instagram.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/instagram.txt",
+      "bytes": 514,
+      "modified": "2026-10-07T00:28:49+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "instagram_reel.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/instagram_reel.mp4",
+      "bytes": 698975,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "master_vertical.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/master_vertical.mp4",
+      "bytes": 698975,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "naver_blog.html",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/naver_blog.html",
+      "bytes": 4345,
+      "modified": "2026-10-07T00:28:49+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "naver_blog.md",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/naver_blog.md",
+      "bytes": 4367,
+      "modified": "2026-10-07T00:28:49+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "production.md",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/production.md",
+      "bytes": 999,
+      "modified": "2026-10-07T00:28:49+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_01.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_01.png",
+      "bytes": 36451,
+      "modified": "2026-10-07T00:28:50+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_02.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_02.png",
+      "bytes": 35699,
+      "modified": "2026-10-07T00:28:55+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_03.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_03.png",
+      "bytes": 33891,
+      "modified": "2026-10-07T00:28:59+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_04.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_04.png",
+      "bytes": 32132,
+      "modified": "2026-10-07T00:29:02+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_05.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_05.png",
+      "bytes": 35816,
+      "modified": "2026-10-07T00:29:06+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_06.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/scene_06.png",
+      "bytes": 35478,
+      "modified": "2026-10-07T00:29:09+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/story_1.png",
+      "bytes": 43880,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/story_2.png",
+      "bytes": 38705,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/story_3.png",
+      "bytes": 47844,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/thumbnail_1.png",
+      "bytes": 30289,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/thumbnail_2.png",
+      "bytes": 37242,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/thumbnail_3.png",
+      "bytes": 31674,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_01.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_01.aiff",
+      "bytes": 111832,
+      "modified": "2026-10-07T00:28:53+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_02.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_02.aiff",
+      "bytes": 118620,
+      "modified": "2026-10-07T00:28:57+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_03.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_03.aiff",
+      "bytes": 126216,
+      "modified": "2026-10-07T00:29:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_04.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_04.aiff",
+      "bytes": 122120,
+      "modified": "2026-10-07T00:29:04+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_05.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_05.aiff",
+      "bytes": 115130,
+      "modified": "2026-10-07T00:29:07+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_06.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/voice_06.aiff",
+      "bytes": 109776,
+      "modified": "2026-10-07T00:29:11+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "youtube.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/youtube.txt",
+      "bytes": 540,
+      "modified": "2026-10-07T00:28:49+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "youtube_short.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/001/youtube_short.mp4",
+      "bytes": 698975,
+      "modified": "2026-10-07T00:29:13+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "captions.srt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/captions.srt",
+      "bytes": 735,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/card_1.png",
+      "bytes": 33735,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/card_2.png",
+      "bytes": 35036,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/card_3.png",
+      "bytes": 33271,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_4.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/card_4.png",
+      "bytes": 31552,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "card_5.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/card_5.png",
+      "bytes": 35152,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_01.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_01.mp4",
+      "bytes": 116215,
+      "modified": "2026-10-10T23:31:39+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_02.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_02.mp4",
+      "bytes": 117293,
+      "modified": "2026-10-10T23:31:43+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_03.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_03.mp4",
+      "bytes": 116666,
+      "modified": "2026-10-10T23:31:46+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_04.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_04.mp4",
+      "bytes": 117495,
+      "modified": "2026-10-10T23:31:50+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_05.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_05.mp4",
+      "bytes": 118251,
+      "modified": "2026-10-10T23:31:55+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "clip_06.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/clip_06.mp4",
+      "bytes": 118501,
+      "modified": "2026-10-10T23:31:59+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "concat.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/concat.txt",
+      "bytes": 114,
+      "modified": "2026-10-10T23:31:59+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "instagram.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/instagram.txt",
+      "bytes": 521,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "instagram_reel.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/instagram_reel.mp4",
+      "bytes": 697811,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "master_vertical.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/master_vertical.mp4",
+      "bytes": 697811,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "naver_blog.html",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/naver_blog.html",
+      "bytes": 3716,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "naver_blog.md",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/naver_blog.md",
+      "bytes": 3754,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "production.md",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/production.md",
+      "bytes": 819,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_01.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_01.png",
+      "bytes": 34385,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_02.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_02.png",
+      "bytes": 35699,
+      "modified": "2026-10-10T23:31:39+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_03.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_03.png",
+      "bytes": 33891,
+      "modified": "2026-10-10T23:31:43+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_04.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_04.png",
+      "bytes": 32132,
+      "modified": "2026-10-10T23:31:46+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_05.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_05.png",
+      "bytes": 35816,
+      "modified": "2026-10-10T23:31:50+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "scene_06.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/scene_06.png",
+      "bytes": 35478,
+      "modified": "2026-10-10T23:31:55+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/story_1.png",
+      "bytes": 42473,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/story_2.png",
+      "bytes": 45169,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "story_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/story_3.png",
+      "bytes": 40187,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_1.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/thumbnail_1.png",
+      "bytes": 31987,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_2.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/thumbnail_2.png",
+      "bytes": 31054,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "thumbnail_3.png",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/thumbnail_3.png",
+      "bytes": 36733,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_01.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_01.aiff",
+      "bytes": 111832,
+      "modified": "2026-10-10T23:31:37+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_02.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_02.aiff",
+      "bytes": 118620,
+      "modified": "2026-10-10T23:31:41+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_03.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_03.aiff",
+      "bytes": 126216,
+      "modified": "2026-10-10T23:31:45+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_04.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_04.aiff",
+      "bytes": 122120,
+      "modified": "2026-10-10T23:31:48+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_05.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_05.aiff",
+      "bytes": 115130,
+      "modified": "2026-10-10T23:31:53+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "voice_06.aiff",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/voice_06.aiff",
+      "bytes": 109776,
+      "modified": "2026-10-10T23:31:57+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "youtube.txt",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/youtube.txt",
+      "bytes": 485,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "youtube_short.mp4",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/061/youtube_short.mp4",
+      "bytes": 697811,
+      "modified": "2026-10-10T23:32:00+09:00",
+      "status": "자동화 원래 위치 유지"
+    },
+    {
+      "category": "자동 생성 홍보 자료",
+      "name": "performance.md",
+      "path": "/Users/Shared/ONARIA/marketing_auto_v5/output/performance.md",
+      "bytes": 256,
+      "modified": "2026-10-10T23:31:33+09:00",
+      "status": "자동화 원래 위치 유지"
+    }
+  ]
+}
