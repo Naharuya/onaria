@@ -13,7 +13,7 @@ export function safeAnswerExamples(values) {
   return [...new Set(values.filter(value => typeof value === 'string')
     .map(value => value.normalize('NFKC').replace(/[\u200B-\u200D\uFEFF]/g, '').trim())
     .filter(value => value.length > 0 && value.length <= 60
-      && /^(?:저는|제가|제 |나는|내 |지금은|오늘은|지금 |오늘 )/u.test(value)
+      && /^(?:저는|제가|제 |나는|내 |지금은|오늘은|지금 |오늘 |I(?:[ ’']|$)|My |Today I |Right now I )/iu.test(value)
       && !/[?？\n]|https?:|\d+\s*[:장절]\s*\d*/u.test(value)
       && assessCrisis(value).level === 0
       && !scriptureAttribution.test(value) && !scriptureReference.test(value)

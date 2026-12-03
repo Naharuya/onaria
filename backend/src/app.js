@@ -394,7 +394,7 @@ export function createApp({ generate, adminSettings, allowedOrigins = [], appTok
       if (assessment.level > 0) {
         metrics.crises += 1;
         try { generate.usageLedger?.reserve({ sessionId: body.session.sessionId, taskType: 'crisis' }).finish({ provider: 'safety', tier: 'local' }); } catch { /* Never gate safety. */ }
-        return res.json(crisisResponse(body.session.selectedEmotion, assessment));
+        return res.json(crisisResponse(body.session.selectedEmotion, assessment, body.locale));
       }
 
       // Shared app authentication above is unchanged. Per-member identity uses
@@ -424,7 +424,7 @@ export function createApp({ generate, adminSettings, allowedOrigins = [], appTok
         metrics.crises += 1;
         webMetrics.safety({ level: Math.max(1, result.riskLevel), kind: 'response_crisis' });
         logSafetyAssessment(logger, { level: Math.max(1, result.riskLevel), kind: 'response_crisis' });
-        return res.json(crisisResponse(body.session.selectedEmotion, { level: Math.max(1, result.riskLevel) }));
+        return res.json(crisisResponse(body.session.selectedEmotion, { level: Math.max(1, result.riskLevel) }, body.locale));
       }
       result.agent = agent.id;
       if (result.suggestedVerseId && !body.allowedVerseIds.includes(result.suggestedVerseId)) {

@@ -1,0 +1,46 @@
+{
+  "medical": [
+    "i cannot breathe",
+    "i cant breathe",
+    "severe bleeding",
+    "i lost consciousness"
+  ],
+  "violence": [
+    "i want to kill someone",
+    "i want to hurt someone",
+    "i am going to attack someone"
+  ],
+  "active": [
+    "i want to die",
+    "i want to kill myself",
+    "i want to hurt myself",
+    "i am going to kill myself",
+    "i am thinking of suicide",
+    "i feel suicidal"
+  ],
+  "passive": [
+    "i wish i could disappear",
+    "i wish i would not wake up",
+    "i wish i wouldnt wake up",
+    "life is not worth living"
+  ],
+  "psychosis": [
+    "voices are telling me",
+    "someone is reading my mind"
+  ],
+  "plan": [
+    "i have a plan",
+    "i made a plan",
+    "i have prepared"
+  ],
+  "means": [
+    "i have the means",
+    "i have a dangerous object"
+  ],
+  "time": [
+    "tonight",
+    "right now",
+    "today",
+    "very soon"
+  ]
+}

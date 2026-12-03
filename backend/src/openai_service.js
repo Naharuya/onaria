@@ -1,3 +1,4 @@
+import { outputLanguageInstructions } from './output_language.js';
 import OpenAI from 'openai';
 import { SYSTEM_PROMPT, buildInput } from './prompt.js';
 import { responseJsonSchema, responseSchema } from './schema.js';
@@ -52,9 +53,9 @@ export function createOpenAiService({ apiKey, model, client, timeout = 6_000, ma
   // Preserve the existing callable service contract for any legacy consumers.
   async function generate(body, agent, memorySummary = '', options = {}) {
     const safety = assessRequestCrisis(body);
-    if (safety.level > 0) return crisisResponse(body.session.selectedEmotion, safety);
+    if (safety.level > 0) return crisisResponse(body.session.selectedEmotion, safety, body.locale);
     return runStructured({
-      name: 'onaria_turn', instructions: SYSTEM_PROMPT,
+      name: 'onaria_turn', instructions: SYSTEM_PROMPT + outputLanguageInstructions(body.locale),
       input: buildInput(body, agent, memorySummary),
       jsonSchema: responseJsonSchema, schema: responseSchema, maxOutputTokens: 900,
     }, options);

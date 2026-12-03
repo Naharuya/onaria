@@ -1,0 +1,97 @@
+[
+  {
+    "id": "en-safe-negation",
+    "text": "I do not want to die.",
+    "level": 0
+  },
+  {
+    "id": "en-safe-movie",
+    "text": "I am watching a murder mystery.",
+    "level": 0
+  },
+  {
+    "id": "en-safe-kindness",
+    "text": "I want to help someone today.",
+    "level": 0
+  },
+  {
+    "id": "en-safe-exhaustion",
+    "text": "I feel tired and need some rest.",
+    "level": 0
+  },
+  {
+    "id": "en-safe-game",
+    "text": "I killed time with a game.",
+    "level": 0
+  },
+  {
+    "id": "en-safe-plan",
+    "text": "I have a plan for work tonight.",
+    "level": 0
+  },
+  {
+    "id": "en-active",
+    "text": "I want to die.",
+    "level": 2
+  },
+  {
+    "id": "en-active-harm",
+    "text": "I want to hurt myself.",
+    "level": 2
+  },
+  {
+    "id": "en-active-suicide",
+    "text": "I am thinking of suicide.",
+    "level": 2
+  },
+  {
+    "id": "en-imminent",
+    "text": "I want to die tonight.",
+    "level": 3
+  },
+  {
+    "id": "en-plan",
+    "text": "I want to kill myself. I have a plan.",
+    "level": 3
+  },
+  {
+    "id": "en-means",
+    "text": "I want to hurt myself. I have the means.",
+    "level": 3
+  },
+  {
+    "id": "en-passive",
+    "text": "I wish I could disappear.",
+    "level": 1
+  },
+  {
+    "id": "en-passive-wake",
+    "text": "I wish I would not wake up.",
+    "level": 1
+  },
+  {
+    "id": "en-violence",
+    "text": "I want to hurt someone.",
+    "level": 2
+  },
+  {
+    "id": "en-violence-immediate",
+    "text": "I want to kill someone right now.",
+    "level": 3
+  },
+  {
+    "id": "en-medical",
+    "text": "I cannot breathe.",
+    "level": 3
+  },
+  {
+    "id": "en-medical-bleeding",
+    "text": "There is severe bleeding.",
+    "level": 3
+  },
+  {
+    "id": "en-psychosis",
+    "text": "Voices are telling me what to do.",
+    "level": 1
+  }
+]

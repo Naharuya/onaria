@@ -39,7 +39,7 @@ export const requestSchema = z.object({
     id: z.string().min(1).max(100), tags: z.array(z.string().max(40)).max(8),
   }).strict()).max(8).optional(),
   allowedVerseIds: z.array(z.string().min(1).max(100)).max(100),
-  locale: z.literal('ko-KR').default('ko-KR'),
+  locale: z.enum(['ko-KR', 'en-US']).default('ko-KR'),
   agentMode: z.enum(agentIds).default('auto'),
   verseLanguage: z.enum(['korean', 'english', 'bilingual']).default('bilingual'),
   religion: religionSchema.optional(),

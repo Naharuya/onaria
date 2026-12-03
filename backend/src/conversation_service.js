@@ -121,8 +121,12 @@ export function createConversationService({ env = process.env, logger = console,
       result.integratedInsight = null;
       if (result.stage === 'verse_offer' || result.stage === 'action') {
         result.stage = 'action';
-        result.message = '지금까지 나눈 마음을 돌아보며, 오늘 할 수 있는 작은 돌봄을 하나 정해 보세요.';
-        result.question = '지금 자신을 위해 할 수 있는 작은 행동은 무엇일까요?';
+        result.message = body.locale === 'en-US'
+          ? 'As you reflect on what you shared, choose one small way to care for yourself today.'
+          : '지금까지 나눈 마음을 돌아보며, 오늘 할 수 있는 작은 돌봄을 하나 정해 보세요.';
+        result.question = body.locale === 'en-US'
+          ? 'What is one small thing you could do for yourself right now?'
+          : '지금 자신을 위해 할 수 있는 작은 행동은 무엇일까요?';
       }
     }
     return responseSchema.parse(result);
@@ -156,7 +160,7 @@ export function createConversationService({ env = process.env, logger = console,
     }
     // Request errors must still reach app.js as HTTP 400, not be swallowed by fallback.
     const body = requestSchema.parse(request);
-    const safety = assessSafety({ userMessage: body.userMessage, emotion: body.session.selectedEmotion, conversationState: body.session });
+    const safety = assessSafety({ userMessage: body.userMessage, emotion: body.session.selectedEmotion, conversationState: body.session, locale: body.locale });
     if (safety) {
       try { lease = usageLedger.reserve({ sessionId: body.session.sessionId, taskType: 'crisis', agent: 'integrated' }); } catch { /* Safety bypass. */ }
       record('safety');
@@ -217,7 +221,8 @@ export function createConversationService({ env = process.env, logger = console,
           const source = sources.find(item => !item.metadata?.sample && item.text.length + item.reference.length < 1000);
           if (!source || confidence < 0.4) throw Error('Insufficient evidence.');
           const response = await fallback(body, agent, memorySummary, routing.tradition !== 'protestant');
-          response.message = `관련 자료입니다.\n\n${source.reference}\n${source.text}`;
+          const intro = body.locale === 'en-US' ? 'Here is a relevant source.' : '관련 자료입니다.';
+          response.message = `${intro}\n\n${source.reference}\n${source.text}`;
           response.suggestedVerseId = null; response.shouldOfferVerse = false;
           if (response.stage === 'verse_offer') response.stage = 'action';
           return responseSchema.parse(response);
