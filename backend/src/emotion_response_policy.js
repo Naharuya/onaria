@@ -22,7 +22,14 @@ export function emotionResponsePolicy(context, detectedEmotion = context.emotion
 }
 export function explicitlyRequestsVerse(text) {
   if (/싫|않|말고|원치|거절|나중|아니/.test(text)) return false;
-  return /말씀|성경|구절/.test(text) && /읽|보고|볼래|원해|주세요|듣/.test(text);
+  if (/말씀|성경|구절/.test(text) && /읽|보고|볼래|원해|주세요|듣/.test(text)) return true;
+
+  const english = text.replace(/[’‘]/g, "'");
+  if (/\b(?:no|not|never|without|later|don't|doesn't|didn't|won't|wouldn't|skip)\b/i.test(english)) return false;
+  const passage = /\b(?:bible|scripture|verses?|passages?)\b/i;
+  const request = /\b(?:please|can (?:i|you|we)|could (?:i|you|we)|may (?:i|we)|would you|i(?:'d| would) like|i want|let's)\b/i;
+  return passage.test(english) && request.test(english)
+    && /\b(?:read|see|hear|listen|share|show|give|find|recommend|like|want)\b/i.test(english);
 }
 export function applySupportTurn(result, turn, context, { allowVerse }) {
   const policy = emotionResponsePolicy(context, turn.emotion);

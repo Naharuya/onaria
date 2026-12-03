@@ -65,6 +65,29 @@ test('English local response preserves safe transitions and canonical Scripture 
   }
 });
 
+test('Korean and English requests use the same approved recommendation rules', async () => {
+  const { explicitlyRequestsVerse } = await import('../src/emotion_response_policy.js');
+  assert.equal(explicitlyRequestsVerse('I read the Bible this morning.'), false);
+  const generate = createLocalConversationService();
+  for (const [korean, english, expected] of [
+    ['말씀을 읽고 싶어요', 'Can we read a Bible verse?', 'PHP_4_6_7'],
+    ['말씀은 나중에 읽고 싶어요', 'I would like to read Scripture later.', null],
+    ['성경 구절은 읽고 싶지 않아요', 'I don’t want to read a Bible verse.', null],
+  ]) {
+    for (const [locale, userMessage] of [['ko-KR', korean], ['en-US', english]]) {
+      const result = await generate({
+        session: { sessionId: 'verse-parity', selectedEmotion: '불안',
+          emotionIntensity: 8, turnCount: 2 },
+        allowedVerseIds: ['PHP_4_6_7', 'PSA_100_4'],
+        locale,
+        userMessage,
+      }, { id: 'integrated' });
+      assert.equal(result.suggestedVerseId, expected, userMessage);
+      assert.equal(result.shouldOfferVerse, expected !== null, userMessage);
+    }
+  }
+});
+
 test('authenticated conversation API serves Korean and English local replies', async (t) => {
   const { createApp } = await import('../src/app.js');
   const { once } = await import('node:events');
