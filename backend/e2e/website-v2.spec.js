@@ -19,6 +19,11 @@ test('brand structure, honest availability, SEO, links and 404', async ({ page, 
         expect(url.protocol, href).toBe('https:');
         continue;
       }
+      if (path === '/' && url.pathname === '/webapp/') {
+        // Production ingress serves the independently deployed Flutter web bundle.
+        expect(href).toBe('/webapp/');
+        continue;
+      }
       const response = await request.get(url.pathname);
       expect(response.status(), href).toBe(200);
       if (url.hash) expect(await response.text(), href).toContain(`id="${url.hash.slice(1)}"`);
@@ -26,7 +31,8 @@ test('brand structure, honest availability, SEO, links and 404', async ({ page, 
   }
   await page.goto('/');
   const ids = await page.locator('main > section').evaluateAll(sections => sections.map(s => s.id || s.className));
-  expect(ids).toEqual(['hero', 'why', 'how-it-works', 'conversation', 'apps', 'safety', 'privacy', 'account-help', 'cta']);
+  expect(ids).toEqual(['hero', 'about', 'experience', 'statement section', 'questions', 'start']);
+  await expect(page.getByRole('link', { name: 'ONARIA 시작하기' })).toHaveAttribute('href', '/webapp/');
   await expect(page.locator('.tradition-card')).toHaveCount(0);
   await expect(page.getByRole('link', { name: '일곱 전통' })).toHaveCount(0);
   await expect(page.locator('#ecosystem')).toHaveCount(0);
@@ -53,13 +59,21 @@ test('keyboard, interactive journey and reduced motion', async ({ page }) => {
   await menu.focus(); await page.keyboard.press('Enter');
   await expect(menu).toHaveAttribute('aria-expanded', 'true');
   await page.keyboard.press('Tab');
-  await expect(page.locator('#site-nav a').first()).toBeFocused();
+  await expect(page.locator('#nav a').first()).toBeFocused();
   await page.keyboard.press('Escape');
   await expect(menu).toBeFocused();
-  await expect(page.locator('#site-nav')).toBeHidden();
-  const second = page.locator('.journey summary').nth(1);
-  await second.focus(); await page.keyboard.press('Enter');
-  await expect(page.locator('.journey details').nth(1)).toHaveAttribute('open', '');
+  await expect(page.locator('#nav')).toBeHidden();
+  const emotion = page.locator('.emotions button').nth(1);
+  await emotion.focus();
+  await page.keyboard.press('Enter');
+  await expect(emotion).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#reflection')).toContainText('호흡');
+  const question = page.locator('#questions summary').first();
+  await question.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#questions details').first()).toHaveAttribute('open', '');
+  await expect(page.locator('#motion')).toBeDisabled();
+  await expect(page.locator('#ambient source')).toHaveCount(0);
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior)).toBe('auto');
   expect(await page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0);
 });
@@ -69,8 +83,8 @@ for (const width of [360, 390, 430, 768, 1024, 1440]) {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
-    await page.locator('.hero-art img').evaluate(img => img.decode());
-    for (const selector of ['.hero', '#how-it-works', '#apps', '#safety']) {
+    await expect(page.locator('#ambient')).toHaveAttribute('poster', /poster\.jpg$/);
+    for (const selector of ['.hero', '#experience', '#questions', '#start']) {
       const section = page.locator(selector);
       await section.scrollIntoViewIfNeeded();
       await section.screenshot({ path: testInfo.outputPath(`${width}-${selector.replace(/[.#]/g, '')}.png`) });

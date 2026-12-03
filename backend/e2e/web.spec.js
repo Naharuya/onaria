@@ -12,9 +12,11 @@ for (const width of [360, 390, 430, 768, 1024, 1280, 1440]) {
       expect(results.violations).toEqual([]);
     }
     await page.goto('/');
-    if (width < 768) { await page.getByRole('button', { name: '메뉴' }).click(); await expect(page.locator('#site-nav')).toBeVisible(); }
-    await page.locator('#site-nav').getByRole('link', { name: '서비스', exact: true }).click();
-    await expect(page).toHaveURL(/\/services$/);
+    const menu = page.getByRole('button', { name: '메뉴' });
+    if (await menu.isVisible()) await menu.click();
+    await expect(page.locator('#nav')).toBeVisible();
+    await page.locator('#nav').getByRole('link', { name: '마음돌봄 경험' }).click();
+    await expect(page).toHaveURL(/#experience$/);
     expect(errors).toEqual([]);
     await page.goto('/'); await page.screenshot({ path: testInfo.outputPath(`homepage-${width}.png`), fullPage: true });
   });
@@ -114,9 +116,16 @@ test('public homepage performance lab sample', async ({ page }, testInfo) => {
     new PerformanceObserver(list => { for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.lab.cls += entry.value; }).observe({ type: 'layout-shift', buffered: true });
     new PerformanceObserver(list => { for (const entry of list.getEntries()) if (entry.interactionId) window.lab.interactionSamplesMs.push(entry.duration); }).observe({ type: 'event', buffered: true, durationThreshold: 16 });
   });
-  await page.goto('/'); await page.locator('.hero-art img').evaluate(img => img.decode());
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await expect(page.locator('#ambient')).toHaveAttribute('poster', /poster\.jpg$/);
+  await page.evaluate(async () => {
+    const poster = new Image();
+    poster.src = document.querySelector('#ambient').poster;
+    await poster.decode();
+  });
   await page.getByRole('button', { name: '메뉴' }).click();
-  await expect(page.locator('#site-nav')).toBeVisible();
+  await expect(page.locator('#nav')).toBeVisible();
   await page.keyboard.press('Escape');
   const sample = await page.evaluate(() => ({ ...window.lab,
     resourceBytes: performance.getEntriesByType('resource').reduce((total, entry) => total + entry.encodedBodySize, 0),
@@ -124,6 +133,7 @@ test('public homepage performance lab sample', async ({ page }, testInfo) => {
   }));
   expect(sample.externalResources).toEqual([]);
   expect(sample.resourceBytes).toBeLessThan(100000);
+  expect(await page.locator('#ambient source').count()).toBe(0);
   expect(sample.cls).toBeLessThan(0.1);
   await testInfo.attach('performance-lab.json', { body: JSON.stringify({ ...sample, profile: '390px / 100ms RTT / 1.6Mbps / CPU 4x', fieldINP: 'Not measured; interaction samples are not field INP' }, null, 2), contentType: 'application/json' });
   console.log('ONARIA_LAB', JSON.stringify(sample));
