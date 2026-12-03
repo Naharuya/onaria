@@ -1,3 +1,4 @@
+import 'support/bundled_verse_clock.dart';
 import 'package:onaria/app/ai_consent.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:async';
@@ -21,7 +22,7 @@ class _OfflineClient implements LlmApiClient {
 
 void main() {
   for (final action in ['stop', 'leave', 'complete', 'error', 'pause-stop']) {
-    testWidgets('bilingual speech lifecycle: $action', (tester) async {
+    testWidgetsWithBundledVerses('bilingual speech lifecycle: $action', (tester) async {
       SharedPreferencesAsyncPlatform.instance =
           InMemorySharedPreferencesAsync.empty();
     await SharedPreferencesAsync().setString(AiConsent.preferenceKey, AiConsent.version);

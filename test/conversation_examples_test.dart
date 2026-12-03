@@ -1,3 +1,4 @@
+import 'support/bundled_verse_clock.dart';
 import 'package:onaria/app/ai_consent.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:onaria/app/app_theme.dart';
@@ -342,7 +343,7 @@ void main() {
     [1, 2, 3],
     [1, 3]
   ]) {
-    testWidgets('세 번째 대화 후 말씀 전환: 실패 회차 $failures', (tester) async {
+    testWidgetsWithBundledVerses('세 번째 대화 후 말씀 전환: 실패 회차 $failures', (tester) async {
       rootBundle.clear();
       await tester.runAsync(() => Future.wait([rootBundle.loadString('assets/data/bible_verses_ko.json'), rootBundle.loadString('assets/data/content_release_baseline.json')]));
       for (final channel in [

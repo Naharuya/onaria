@@ -1,3 +1,4 @@
+import 'support/bundled_verse_clock.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:onaria/app/app_theme.dart';
@@ -45,7 +46,7 @@ void main() {
     await tester.pumpWidget(const SizedBox());
   });
 
-  testWidgets(
+  testWidgetsWithBundledVerses(
       'completion connects to the bundled rest scripture with its reference',
       (tester) async {
     var now = DateTime(2026, 9, 11);

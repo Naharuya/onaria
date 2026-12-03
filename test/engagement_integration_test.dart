@@ -1,3 +1,4 @@
+import 'support/bundled_verse_clock.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -112,7 +113,7 @@ void main() {
     await settle(tester);
   }
 
-  testWidgets('menu opens game, settings and verse records; back returns home',
+  testWidgetsWithBundledVerses('menu opens game, settings and verse records; back returns home',
       (tester) async {
     await start(tester);
     expect(gateway.requests, 0);
@@ -167,7 +168,7 @@ void main() {
     expect(find.text('오늘의 말씀'), findsNothing);
   });
 
-  testWidgets('saved verses survive controller restart and removal persists',
+  testWidgetsWithBundledVerses('saved verses survive controller restart and removal persists',
       (tester) async {
     await start(tester);
     await menu(tester, '말씀과 작은 기록');
